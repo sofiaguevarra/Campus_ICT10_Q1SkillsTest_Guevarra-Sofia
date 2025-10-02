@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+   <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<head>
+    <title>Food Ordering System</title>
+    <style>
+      body {
+         font-family: fantasy;
+         background: #8e557f;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         }
+      input {
+         margin: 8px 0;
+         padding: 8px;
+         width: 90%;
+         border: 1px solid #ccc;
+         border-radius: 6px;
+      }
+      button {
+         background-color: palevioletred;
+         color: white;
+         padding: 10px;
+         width: 100%;
+         border: none;
+         border-radius: 6px;
+         cursor: pointer;
+      }
+      button:hover {
+         background-color: rgb(205, 196, 255);
+      }
+   </style>
+</head>
+<body>
+    <form>
+    <h3>Menu:</h3>
+    <input type="checkbox" id="baked pasta"> Pasta - ₱120<br>
+    <input type="checkbox" id="fries"> Fries - ₱30<br>
+    <input type="checkbox" id="corndog"> Corn Dog - ₱60<br>
+    <input type="checkbox" id="icedtea"> Iced Tea - ₱25<br>
+    <input type="checkbox" id="lemonade"> Lemonade - ₱20<br>
+
+    <h3>Customer Details:</h3>
+    <input type="text" id="name" placeholder="Name"><br>
+    <input type="text" id="address" placeholder="Address"><br>
+    <input type="text" id="contact" placeholder="Contact Number"><br><br>
+
+    <button py-click="create_order()">Create Order</button>
+
+    <h3>Order Summary</h3>
+    <div id="output"></div>
+    </form>
+        <py-script src="main.py"></py-script>
+  
+</body>
+</html>
